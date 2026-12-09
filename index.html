@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CINEMA — смотри лучшее кино</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/movies.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+  <a class="logo" href="index.html">
+    <span class="logo-mark">C</span> CINE<span>MA</span>
+  </a>
+
+  <nav class="main-nav">
+    <a class="active" href="#home">Главная</a>
+    <a href="#movies">Фильмы</a>
+    <a href="#genres">Жанры</a>
+    <a href="#favorites">Мой список
+      <span id="favorite-count" class="nav-count">0</span>
+    </a>
+  </nav>
+
+  <label class="search-box">
+    <span class="search-icon">⌕</span>
+    <input id="search-input" type="search"
+      placeholder="Найти фильм..." autocomplete="off">
+  </label>
+
+  <button class="mobile-menu" id="mobile-menu">☰</button>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="hero-shade"></div>
+
+    <div class="hero-content">
+      <p class="eyebrow">✦ ВЫБОР РЕДАКЦИИ</p>
+
+      <h1>
+        Истории, которые<br>
+        <span>остаются с тобой.</span>
+      </h1>
+
+      <p class="hero-description">
+        Открывай новые миры. Выбирай фильмы под настроение
+        и находи свою следующую любимую историю.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#movies" class="btn btn-primary">
+          Смотреть каталог →
+        </a>
+
+        <a href="#genres" class="btn btn-ghost">
+          Выбрать жанр
+        </a>
+      </div>
+
+      <div class="hero-meta">
+        <span>Подборка недели</span>
+        <span>•</span>
+        <span>Кино для каждого настроения</span>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="hero-poster"></div>
+      <div class="poster-caption">CINEMA / COLLECTION 2026</div>
+    </div>
+  </section>
+
+  <section class="section genre-section" id="genres">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">НАЙДИ СВОЁ НАСТРОЕНИЕ</p>
+        <h2>Жанры</h2>
+      </div>
+
+      <button class="text-button" id="clear-filter">
+        Все фильмы →
+      </button>
+    </div>
+
+    <div class="genre-list" id="genre-list"></div>
+  </section>
+
+  <section class="section" id="movies">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">КАТАЛОГ CINEMA</p>
+        <h2 id="catalog-title">Популярные фильмы</h2>
+      </div>
+
+      <span class="result-count" id="result-count"></span>
+    </div>
+
+    <div class="movie-grid" id="movie-grid"></div>
+
+    <div class="empty-state hidden" id="empty-state">
+      <div class="empty-icon">⌕</div>
+      <h3>Ничего не найдено</h3>
+      <p>Попробуй изменить запрос или выбрать другой жанр.</p>
+      <button class="btn btn-primary" id="reset-search">
+        Показать все фильмы
+      </button>
+    </div>
+  </section>
+
+  <section class="section favorites-section" id="favorites">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">СОХРАНИ НА ПОТОМ</p>
+        <h2>Мой список</h2>
+      </div>
+      <span class="result-count">Твои избранные фильмы</span>
+    </div>
+
+    <div class="movie-grid" id="favorites-grid"></div>
+
+    <p class="favorites-empty" id="favorites-empty">
+      Здесь пока пусто. Нажми на ♡ у фильма,
+      чтобы добавить его в список.
+    </p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <a class="logo" href="index.html">
+    <span class="logo-mark">C</span> CINE<span>MA</span>
+  </a>
+
+  <p>Твой следующий любимый фильм начинается здесь.</p>
+
+  <span>© 2026 CINEMA.</span>
+</footer>
+
+</body>
+</html>
